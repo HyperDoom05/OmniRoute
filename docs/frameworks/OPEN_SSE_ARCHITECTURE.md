@@ -228,27 +228,30 @@ export async function handleComboChat(body, comboId): Promise<ChatResult> {
 }
 ```
 
-Supports **19 routing strategies** (see `src/shared/constants/routingStrategies.ts`):
+Supports **20 routing strategies** (see `src/shared/constants/routingStrategies.ts`):
 
-| Strategy            | Behavior                                                                  |
-| ------------------- | ------------------------------------------------------------------------- |
-| `priority`          | First-target ordered list                                                 |
-| `weighted`          | Probabilistic by per-target weight                                        |
-| `round-robin`       | Cycle through targets in order                                            |
-| `context-relay`     | Hand off context across targets                                           |
-| `fill-first`        | Fill quota before moving to next                                          |
-| `p2c`               | Power of two choices                                                      |
-| `random`            | Uniform random                                                            |
-| `least-used`        | Pick the one with fewest recent uses                                      |
-| `cost-optimized`    | Cheapest healthy target first                                             |
-| `reset-aware`       | Aware of provider reset windows                                           |
-| `reset-window`      | Reset window-based routing                                                |
-| `headroom`          | Most remaining quota headroom first                                       |
-| `strict-random`     | Truly uniform (no quality weighting)                                      |
-| `auto`              | Use 16-factor scoring (`autoCombo/`)                                      |
-| `lkgp`              | Last known good provider first                                            |
-| `context-optimized` | Best for long-context requests                                            |
-| `fusion`            | Fan out to a panel in parallel, then synthesize via a judge (`fusion.ts`) |
+| Strategy            | Behavior                                                                                                      |
+| ------------------- | ------------------------------------------------------------------------------------------------------------- |
+| `priority`          | First-target ordered list                                                                                     |
+| `weighted`          | Probabilistic by per-target weight                                                                            |
+| `round-robin`       | Cycle through targets in order                                                                                |
+| `context-relay`     | Hand off context across targets                                                                               |
+| `fill-first`        | Fill quota before moving to next                                                                              |
+| `p2c`               | Power of two choices                                                                                          |
+| `random`            | Uniform random                                                                                                |
+| `least-used`        | Pick the one with fewest recent uses                                                                          |
+| `cost-optimized`    | Cheapest healthy target first                                                                                 |
+| `reset-aware`       | Aware of provider reset windows                                                                               |
+| `reset-window`      | Reset window-based routing                                                                                    |
+| `headroom`          | Most remaining quota headroom first                                                                           |
+| `quota-weighted`    | Skip exhausted accounts, then pick among the rest in proportion to remaining quota, divided by in-flight load |
+| `strict-random`     | Truly uniform (no quality weighting)                                                                          |
+| `auto`              | Use 16-factor scoring (`autoCombo/`)                                                                          |
+| `lkgp`              | Last known good provider first                                                                                |
+| `context-optimized` | Best for long-context requests                                                                                |
+| `cache-optimized`   | Targets with stronger prompt-cache affinity first                                                             |
+| `fusion`            | Fan out to a panel in parallel, then synthesize via a judge (`fusion.ts`)                                     |
+| `pipeline`          | Run targets in sequence, each step's output feeding the next                                                  |
 
 ### base.ts (1170 LOC)
 

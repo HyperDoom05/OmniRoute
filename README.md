@@ -362,9 +362,9 @@ No combo to create. Set your model to `auto` (or a variant) and OmniRoute builds
 
 ##
 
-### 🔀 Or build your own — 19 routing strategies
+### 🔀 Or build your own — 20 routing strategies
 
-All **19** strategies — mix & match per combo step:
+All **20** strategies — mix & match per combo step:
 
 <table>
   <tr>
@@ -466,6 +466,11 @@ All **19** strategies — mix & match per combo step:
     <td align="center">19</td>
     <td nowrap><code>pipeline</code></td>
     <td>Chain steps — each target's output feeds the next one 🔗</td>
+  </tr>
+  <tr>
+    <td align="center">20</td>
+    <td nowrap><code>quota-weighted</code></td>
+    <td>Skip exhausted accounts, then pick among the rest in proportion to remaining quota, divided by in-flight load</td>
   </tr>
 </table>
 
