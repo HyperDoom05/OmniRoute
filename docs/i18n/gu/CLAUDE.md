@@ -15,7 +15,7 @@ npm run build                  # ઉત્પાદન બિલ્ડ (Next.js 
 npm run lint                   # ESLint (0 ભૂલો અપેક્ષિત; ચેતવણીઓ પૂર્વ-અસ્તિત્વમાં છે)
 npm run typecheck:core         # TypeScript ચેક (સફળ હોવું જોઈએ)
 npm run typecheck:noimplicit:core  # કડક ચેક (કોઈ પણ નમ્ર નથી)
-npm run test:coverage          # યુનિટ પરીક્ષાઓ + કવરેજ ગેટ (75/75/75/70 — નિવેદનો/લાઇનો/ફંક્શન/શાખાઓ)
+npm run test:coverage          # યુનિટ પરીક્ષાઓ + કવરેજ ગેટ (60/60/60/60 — નિવેદનો/લાઇનો/ફંક્શન/શાખાઓ)
 npm run check                  # lint + પરીક્ષા સંયુક્ત
 npm run check:cycles           # વર્તુળની નિર્ભરતા શોધો
 ```
@@ -325,7 +325,7 @@ baseCooldownMs * 2 ** failureIndex;
 | E2E (પ્લેવિરાઇટ)         | `npm run test:e2e`                                                |
 | પ્રોટોકોલ E2E (MCP+A2A)  | `npm run test:protocols:e2e`                                      |
 | ઇકોસિસ્ટમ                | `npm run test:ecosystem`                                          |
-| કવરેજ ગેટ                | `npm run test:coverage` (75/75/75/70 — નિવેદનો/લાઇન/ફંક્શન/શાખાઓ) |
+| કવરેજ ગેટ                | `npm run test:coverage` (60/60/60/60 — નિવેદનો/લાઇન/ફંક્શન/શાખાઓ) |
 | કવરેજ રિપોર્ટ            | `npm run coverage:report`                                         |
 
 **PR નિયમ**: જો તમે `src/`, `open-sse/`, `electron/`, અથવા `bin/` માં ઉત્પાદન કોડ બદલો છો, તો તમારે તે જ PR માં પરીક્ષણો સામેલ કરવા અથવા અપડેટ કરવા જોઈએ.

@@ -15,7 +15,7 @@ npm run build                  # உற்பத்தி கட்டமைப�
 npm run lint                   # ESLint (0 பிழைகள் எதிர்பார்க்கப்படுகின்றன; எச்சரிக்கைகள் முன்னதாகவே உள்ளன)
 npm run typecheck:core         # TypeScript சரிபார்ப்பு (சுத்தமாக இருக்க வேண்டும்)
 npm run typecheck:noimplicit:core  # கடுமையான சரிபார்ப்பு (எந்த implicit any இல்லை)
-npm run test:coverage          # யூனிட் சோதனைகள் + கவரேஜ் கேட் (75/75/75/70 — அறிக்கைகள்/வரிசைகள்/செயல்பாடுகள்/கிளைகள்)
+npm run test:coverage          # யூனிட் சோதனைகள் + கவரேஜ் கேட் (60/60/60/60 — அறிக்கைகள்/வரிசைகள்/செயல்பாடுகள்/கிளைகள்)
 npm run check                  # lint + சோதனை ஒன்றிணைக்கப்பட்டது
 npm run check:cycles           # சுற்றுப்பாதை சார்ந்த சார்புகளை கண்டறியவும்
 ```
@@ -327,7 +327,7 @@ baseCooldownMs * 2 ** failureIndex;
 | E2E (Playwright)           | `npm run test:e2e`                                                               |
 | புரோட்டோகால் E2E (MCP+A2A) | `npm run test:protocols:e2e`                                                     |
 | சூழல்                      | `npm run test:ecosystem`                                                         |
-| கவரேஜ் கேட்                | `npm run test:coverage` (75/75/75/70 — அறிக்கைகள்/வரிசைகள்/செயல்பாடுகள்/கிளைகள்) |
+| கவரேஜ் கேட்                | `npm run test:coverage` (60/60/60/60 — அறிக்கைகள்/வரிசைகள்/செயல்பாடுகள்/கிளைகள்) |
 | கவரேஜ் அறிக்கை             | `npm run coverage:report`                                                        |
 
 **PR விதி**: நீங்கள் `src/`, `open-sse/`, `electron/`, அல்லது `bin/` இல் உற்பத்தி குறியீட்டை மாற்றினால், அதே PR இல் சோதனைகளை சேர்க்க அல்லது புதுப்பிக்க வேண்டும்.

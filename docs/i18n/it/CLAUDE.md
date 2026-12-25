@@ -15,7 +15,7 @@ npm run build                  # Build di produzione (Next.js 16 standalone)
 npm run lint                   # ESLint (0 errori previsti; avvisi già esistenti)
 npm run typecheck:core         # Controllo TypeScript (dovrebbe essere pulito)
 npm run typecheck:noimplicit:core  # Controllo rigoroso (nessun implicit any)
-npm run test:coverage          # Test unitari + gate di copertura (75/75/75/70 — dichiarazioni/righe/funzioni/rami)
+npm run test:coverage          # Test unitari + gate di copertura (60/60/60/60 — dichiarazioni/righe/funzioni/rami)
 npm run check                  # lint + test combinati
 npm run check:cycles           # Rileva dipendenze circolari
 ```
@@ -352,7 +352,7 @@ Per qualsiasi modifica non banale, leggi prima il documento di approfondimento c
 | E2E (Playwright)        | `npm run test:e2e`                                                        |
 | Protocol E2E (MCP+A2A)  | `npm run test:protocols:e2e`                                              |
 | Ecosistema              | `npm run test:ecosystem`                                                  |
-| Porta di copertura      | `npm run test:coverage` (75/75/75/70 — dichiarazioni/righe/funzioni/rami) |
+| Porta di copertura      | `npm run test:coverage` (60/60/60/60 — dichiarazioni/righe/funzioni/rami) |
 | Rapporto di copertura   | `npm run coverage:report`                                                 |
 
 **Regola PR**: Se modifichi il codice di produzione in `src/`, `open-sse/`, `electron/`, o `bin/`, devi includere o aggiornare i test nella stessa PR.

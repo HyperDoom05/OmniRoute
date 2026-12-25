@@ -15,7 +15,7 @@ npm run build                  # Produktionsbygning (Next.js 16 standalone)
 npm run lint                   # ESLint (0 fejl forventet; advarsler er forudgående)
 npm run typecheck:core         # TypeScript tjek (skal være rent)
 npm run typecheck:noimplicit:core  # Streng tjek (ingen implicit any)
-npm run test:coverage          # Enhedstest + dækning gate (75/75/75/70 — udsagn/linjer/funktioner/grene)
+npm run test:coverage          # Enhedstest + dækning gate (60/60/60/60 — udsagn/linjer/funktioner/grene)
 npm run check                  # lint + test kombineret
 npm run check:cycles           # Registrer cirkulære afhængigheder
 ```
@@ -353,7 +353,7 @@ For enhver ikke-trivial ændring, læs den matchende dybdegående først:
 | E2E (Playwright)        | `npm run test:e2e`                                                     |
 | Protokol E2E (MCP+A2A)  | `npm run test:protocols:e2e`                                           |
 | Økosystem               | `npm run test:ecosystem`                                               |
-| Dækningsgrænse          | `npm run test:coverage` (75/75/75/70 — udsagn/linjer/funktioner/grene) |
+| Dækningsgrænse          | `npm run test:coverage` (60/60/60/60 — udsagn/linjer/funktioner/grene) |
 | Dækningsrapport         | `npm run coverage:report`                                              |
 
 **PR-regel**: Hvis du ændrer produktionskode i `src/`, `open-sse/`, `electron/` eller `bin/`, skal du inkludere eller opdatere tests i den samme PR.

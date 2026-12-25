@@ -15,7 +15,7 @@ npm run build                  # Build produksi (Next.js 16 standalone)
 npm run lint                   # ESLint (0 kesalahan yang diharapkan; peringatan sudah ada sebelumnya)
 npm run typecheck:core         # Pemeriksaan TypeScript (harus bersih)
 npm run typecheck:noimplicit:core  # Pemeriksaan ketat (tidak ada implicit any)
-npm run test:coverage          # Unit tests + coverage gate (75/75/75/70 — pernyataan/garis/fungsi/cabang)
+npm run test:coverage          # Unit tests + coverage gate (60/60/60/60 — pernyataan/garis/fungsi/cabang)
 npm run check                  # lint + test digabungkan
 npm run check:cycles           # Deteksi ketergantungan melingkar
 ```
@@ -348,7 +348,7 @@ Untuk setiap perubahan yang tidak sepele, baca penjelasan mendalam yang sesuai t
 | E2E (Playwright)        | `npm run test:e2e`                                                     |
 | Protokol E2E (MCP+A2A)  | `npm run test:protocols:e2e`                                           |
 | Ekosistem               | `npm run test:ecosystem`                                               |
-| Gerbang cakupan         | `npm run test:coverage` (75/75/75/70 — pernyataan/garis/fungsi/cabang) |
+| Gerbang cakupan         | `npm run test:coverage` (60/60/60/60 — pernyataan/garis/fungsi/cabang) |
 | Laporan cakupan         | `npm run coverage:report`                                              |
 
 **Aturan PR**: Jika Anda mengubah kode produksi di `src/`, `open-sse/`, `electron/`, atau `bin/`, Anda harus menyertakan atau memperbarui pengujian dalam PR yang sama.

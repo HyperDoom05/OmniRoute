@@ -15,7 +15,7 @@ npm run build                  # প্রোডাকশন বিল্ড (Ne
 npm run lint                   # ESLint (0 ত্রুটি প্রত্যাশিত; সতর্কতা পূর্ব-বিদ্যমান)
 npm run typecheck:core         # TypeScript পরীক্ষা (পরিষ্কার হওয়া উচিত)
 npm run typecheck:noimplicit:core  # কঠোর পরীক্ষা (কোনও ইম্প্লিসিট অ্যানি নেই)
-npm run test:coverage          # ইউনিট পরীক্ষা + কভারেজ গেট (75/75/75/70 — বিবৃতি/লাইন/ফাংশন/শাখা)
+npm run test:coverage          # ইউনিট পরীক্ষা + কভারেজ গেট (60/60/60/60 — বিবৃতি/লাইন/ফাংশন/শাখা)
 npm run check                  # lint + পরীক্ষা একত্রিত
 npm run check:cycles           # বৃত্তাকার নির্ভরতাগুলি সনাক্ত করুন
 ```
@@ -327,7 +327,7 @@ baseCooldownMs * 2 ** failureIndex;
 | E2E (Playwright)        | `npm run test:e2e`                                             |
 | প্রোটোকল E2E (MCP+A2A)  | `npm run test:protocols:e2e`                                   |
 | ইকোসিস্টেম              | `npm run test:ecosystem`                                       |
-| কভারেজ গেট              | `npm run test:coverage` (75/75/75/70 — বিবৃতি/লাইন/ফাংশন/শাখা) |
+| কভারেজ গেট              | `npm run test:coverage` (60/60/60/60 — বিবৃতি/লাইন/ফাংশন/শাখা) |
 | কভারেজ রিপোর্ট          | `npm run coverage:report`                                      |
 
 **PR নিয়ম**: যদি আপনি `src/`, `open-sse/`, `electron/`, বা `bin/` এ উৎপাদন কোড পরিবর্তন করেন, তাহলে আপনাকে একই PR-এ পরীক্ষা অন্তর্ভুক্ত বা আপডেট করতে হবে।

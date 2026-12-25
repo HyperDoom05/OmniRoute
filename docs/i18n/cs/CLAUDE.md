@@ -15,7 +15,7 @@ npm run build                  # Produkční build (Next.js 16 standalone)
 npm run lint                   # ESLint (0 chyb očekáváno; varování jsou předchozí)
 npm run typecheck:core         # Kontrola TypeScriptu (mělo by být čisté)
 npm run typecheck:noimplicit:core  # Přísná kontrola (žádné implicitní any)
-npm run test:coverage          # Jednotkové testy + pokrytí (75/75/75/70 — prohlášení/řádky/funkce/větve)
+npm run test:coverage          # Jednotkové testy + pokrytí (60/60/60/60 — prohlášení/řádky/funkce/větve)
 npm run check                  # lint + testy dohromady
 npm run check:cycles           # Detekce cyklických závislostí
 ```
@@ -348,7 +348,7 @@ Před jakoukoli netriviální změnou si nejprve přečtěte odpovídající pod
 | E2E (Playwright)        | `npm run test:e2e`                                                 |
 | Protokol E2E (MCP+A2A)  | `npm run test:protocols:e2e`                                       |
 | Ekosystém               | `npm run test:ecosystem`                                           |
-| Brána pokrytí           | `npm run test:coverage` (75/75/75/70 — příkazy/řádky/funkce/větve) |
+| Brána pokrytí           | `npm run test:coverage` (60/60/60/60 — příkazy/řádky/funkce/větve) |
 | Zpráva o pokrytí        | `npm run coverage:report`                                          |
 
 **Pravidlo PR**: Pokud změníte produkční kód v `src/`, `open-sse/`, `electron/` nebo `bin/`, musíte zahrnout nebo aktualizovat testy ve stejném PR.

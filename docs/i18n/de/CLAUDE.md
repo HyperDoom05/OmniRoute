@@ -15,7 +15,7 @@ npm run build                  # Produktionsbuild (Next.js 16 standalone)
 npm run lint                   # ESLint (0 Fehler erwartet; Warnungen sind bereits vorhanden)
 npm run typecheck:core         # TypeScript-Überprüfung (sollte sauber sein)
 npm run typecheck:noimplicit:core  # Strenge Überprüfung (kein implizites any)
-npm run test:coverage          # Unit-Tests + Coverage-Gate (75/75/75/70 — Anweisungen/Zeilen/Funktionen/Zweige)
+npm run test:coverage          # Unit-Tests + Coverage-Gate (60/60/60/60 — Anweisungen/Zeilen/Funktionen/Zweige)
 npm run check                  # lint + test kombiniert
 npm run check:cycles           # Zirkuläre Abhängigkeiten erkennen
 ```
@@ -350,7 +350,7 @@ Für jede nicht triviale Änderung lesen Sie zuerst das entsprechende Deep-Dive:
 | E2E (Playwright)        | `npm run test:e2e`                                                           |
 | Protokoll E2E (MCP+A2A) | `npm run test:protocols:e2e`                                                 |
 | Ökosystem               | `npm run test:ecosystem`                                                     |
-| Coverage-Gate           | `npm run test:coverage` (75/75/75/70 — Anweisungen/Zeilen/Funktionen/Zweige) |
+| Coverage-Gate           | `npm run test:coverage` (60/60/60/60 — Anweisungen/Zeilen/Funktionen/Zweige) |
 | Coverage-Bericht        | `npm run coverage:report`                                                    |
 
 **PR-Regel**: Wenn Sie Produktionscode in `src/`, `open-sse/`, `electron/` oder `bin/` ändern, müssen Sie Tests im selben PR einfügen oder aktualisieren.

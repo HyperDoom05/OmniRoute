@@ -15,7 +15,7 @@ npm run build                  # Build de producție (Next.js 16 standalone)
 npm run lint                   # ESLint (0 erori așteptate; avertizările sunt preexistente)
 npm run typecheck:core         # Verificare TypeScript (ar trebui să fie curat)
 npm run typecheck:noimplicit:core  # Verificare strictă (fără implicit any)
-npm run test:coverage          # Teste unitare + prag de acoperire (75/75/75/70 — declarații/linii/funcții/ramuri)
+npm run test:coverage          # Teste unitare + prag de acoperire (60/60/60/60 — declarații/linii/funcții/ramuri)
 npm run check                  # lint + test combinate
 npm run check:cycles           # Detectează dependențe circulare
 ```
@@ -349,7 +349,7 @@ Pentru orice modificare non-trivială, citiți mai întâi analiza corespunzăto
 | E2E (Playwright)        | `npm run test:e2e`                                                      |
 | Protocol E2E (MCP+A2A)  | `npm run test:protocols:e2e`                                            |
 | Ecosistem               | `npm run test:ecosystem`                                                |
-| Poarta de acoperire     | `npm run test:coverage` (75/75/75/70 — declarații/linie/funcții/ramuri) |
+| Poarta de acoperire     | `npm run test:coverage` (60/60/60/60 — declarații/linie/funcții/ramuri) |
 | Raport de acoperire     | `npm run coverage:report`                                               |
 
 **Regula PR**: Dacă schimbi codul de producție în `src/`, `open-sse/`, `electron/`, sau `bin/`, trebuie să incluzi sau să actualizezi teste în același PR.

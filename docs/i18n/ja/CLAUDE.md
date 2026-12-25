@@ -15,7 +15,7 @@ npm run build                  # プロダクションビルド（Next.js 16 ス
 npm run lint                   # ESLint（エラーは0件予想; 警告は既存）
 npm run typecheck:core         # TypeScript チェック（クリーンであるべき）
 npm run typecheck:noimplicit:core  # 厳密チェック（暗黙の any はなし）
-npm run test:coverage          # ユニットテスト + カバレッジゲート（75/75/75/70 — ステートメント/行/関数/ブランチ）
+npm run test:coverage          # ユニットテスト + カバレッジゲート（60/60/60/60 — ステートメント/行/関数/ブランチ）
 npm run check                  # lint + テストの組み合わせ
 npm run check:cycles           # 循環依存関係を検出
 ```
@@ -329,7 +329,7 @@ baseCooldownMs * 2 ** failureIndex;
 | E2E (Playwright)        | `npm run test:e2e`                                                      |
 | プロトコルE2E (MCP+A2A) | `npm run test:protocols:e2e`                                            |
 | エコシステム            | `npm run test:ecosystem`                                                |
-| カバレッジゲート        | `npm run test:coverage` (75/75/75/70 — ステートメント/行/関数/ブランチ) |
+| カバレッジゲート        | `npm run test:coverage` (60/60/60/60 — ステートメント/行/関数/ブランチ) |
 | カバレッジレポート      | `npm run coverage:report`                                               |
 
 **PRルール**: `src/`、`open-sse/`、`electron/`、または `bin/` のプロダクションコードを変更した場合、同じPRにテストを含めるか更新する必要があります。

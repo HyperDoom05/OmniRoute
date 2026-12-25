@@ -15,7 +15,7 @@ npm run build                  # بناء الإنتاج (Next.js 16 مستقل)
 npm run lint                   # ESLint (0 أخطاء متوقعة؛ التحذيرات موجودة مسبقًا)
 npm run typecheck:core         # فحص TypeScript (يجب أن يكون نظيفًا)
 npm run typecheck:noimplicit:core  # فحص صارم (لا أي ضمني)
-npm run test:coverage          # اختبارات الوحدة + بوابة التغطية (75/75/75/70 — العبارات/الأسطر/الدوال/الفروع)
+npm run test:coverage          # اختبارات الوحدة + بوابة التغطية (60/60/60/60 — العبارات/الأسطر/الدوال/الفروع)
 npm run check                  # lint + اختبار مجتمعة
 npm run check:cycles           # اكتشاف الاعتماديات الدائرية
 ```
@@ -332,7 +332,7 @@ baseCooldownMs * 2 ** failureIndex;
 | E2E (Playwright)        | `npm run test:e2e`                                                    |
 | بروتوكول E2E (MCP+A2A)  | `npm run test:protocols:e2e`                                          |
 | النظام البيئي           | `npm run test:ecosystem`                                              |
-| بوابة التغطية           | `npm run test:coverage` (75/75/75/70 — العبارات/الأسطر/الدوال/الفروع) |
+| بوابة التغطية           | `npm run test:coverage` (60/60/60/60 — العبارات/الأسطر/الدوال/الفروع) |
 | تقرير التغطية           | `npm run coverage:report`                                             |
 
 **قاعدة PR**: إذا قمت بتغيير كود الإنتاج في `src/`، `open-sse/`، `electron/`، أو `bin/`، يجب عليك تضمين أو تحديث الاختبارات في نفس PR.

@@ -15,7 +15,7 @@ npm run build                  # İstehsal üçün qurma (Next.js 16 müstəqil)
 npm run lint                   # ESLint (0 səhv gözlənilir; xəbərdarlıqlar mövcuddur)
 npm run typecheck:core         # TypeScript yoxlaması (təmiz olmalıdır)
 npm run typecheck:noimplicit:core  # Sıx yoxlama (implicit any olmamalıdır)
-npm run test:coverage          # Birlik testləri + əhatə qapısı (75/75/75/70 — ifadələr/sətirlər/funksiyalar/şöbələr)
+npm run test:coverage          # Birlik testləri + əhatə qapısı (60/60/60/60 — ifadələr/sətirlər/funksiyalar/şöbələr)
 npm run check                  # lint + test birləşdirilmiş
 npm run check:cycles           # Dairəvi asılılıqları aşkar et
 ```
@@ -343,7 +343,7 @@ Hər hansı qeyri-adi dəyişiklik üçün, uyğun dərin araşdırmanı əvvəl
 | E2E (Playwright)        | `npm run test:e2e`                                                            |
 | Protokol E2E (MCP+A2A)  | `npm run test:protocols:e2e`                                                  |
 | Ekosistem               | `npm run test:ecosystem`                                                      |
-| Coverage gate           | `npm run test:coverage` (75/75/75/70 — ifadələr/sətirlər/funksiyalar/şaxələr) |
+| Coverage gate           | `npm run test:coverage` (60/60/60/60 — ifadələr/sətirlər/funksiyalar/şaxələr) |
 | Coverage report         | `npm run coverage:report`                                                     |
 
 **PR qaydası**: Əgər `src/`, `open-sse/`, `electron/`, və ya `bin/` içərisində istehsal kodunu dəyişsəniz, eyni PR-da testləri daxil etməli və ya yeniləməlisiniz.

@@ -15,7 +15,7 @@ npm run build                  # Production build (Next.js 16 standalone)
 npm run lint                   # ESLint (0 errors ang inaasahan; warnings ay pre-existing)
 npm run typecheck:core         # TypeScript check (dapat ay malinis)
 npm run typecheck:noimplicit:core  # Mahigpit na check (walang implicit any)
-npm run test:coverage          # Unit tests + coverage gate (75/75/75/70 — statements/lines/functions/branches)
+npm run test:coverage          # Unit tests + coverage gate (60/60/60/60 — statements/lines/functions/branches)
 npm run check                  # lint + test na pinagsama
 npm run check:cycles           # Tukuyin ang circular dependencies
 ```
@@ -349,7 +349,7 @@ Para sa anumang hindi simpleng pagbabago, basahin muna ang kaukulang malalim na 
 | E2E (Playwright)        | `npm run test:e2e`                                                   |
 | Protocol E2E (MCP+A2A)  | `npm run test:protocols:e2e`                                         |
 | Ecosystem               | `npm run test:ecosystem`                                             |
-| Coverage gate           | `npm run test:coverage` (75/75/75/70 — pahayag/linya/fuctions/sanga) |
+| Coverage gate           | `npm run test:coverage` (60/60/60/60 — pahayag/linya/fuctions/sanga) |
 | Coverage report         | `npm run coverage:report`                                            |
 
 **PR patakaran**: Kung babaguhin mo ang production code sa `src/`, `open-sse/`, `electron/`, o `bin/`, kailangan mong isama o i-update ang mga pagsubok sa parehong PR.

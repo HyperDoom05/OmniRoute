@@ -15,7 +15,7 @@ npm run build                  # ఉత్పత్తి నిర్మాణ�
 npm run lint                   # ESLint (0 తప్పులు ఆశించబడుతున్నాయి; హెచ్చరికలు ముందుగా ఉన్నాయి)
 npm run typecheck:core         # TypeScript తనిఖీ (స్వచ్ఛంగా ఉండాలి)
 npm run typecheck:noimplicit:core  # కఠినమైన తనిఖీ (ఏదైనా అర్థం లేకుండా లేదు)
-npm run test:coverage          # యూనిట్ పరీక్షలు + కవరేజ్ గేట్ (75/75/75/70 — స్టేట్‌మెంట్‌లు/లైన్లు/ఫంక్షన్‌లు/శాఖలు)
+npm run test:coverage          # యూనిట్ పరీక్షలు + కవరేజ్ గేట్ (60/60/60/60 — స్టేట్‌మెంట్‌లు/లైన్లు/ఫంక్షన్‌లు/శాఖలు)
 npm run check                  # lint + పరీక్షలు కలిపి
 npm run check:cycles           # చక్రాకార ఆధారాలను గుర్తించండి
 ```
@@ -323,7 +323,7 @@ baseCooldownMs * 2 ** failureIndex;
 | E2E (ప్లేవ్రైట్)          | `npm run test:e2e`                                                               |
 | ప్రోటోకాల్ E2E (MCP+A2A)  | `npm run test:protocols:e2e`                                                     |
 | పర్యావరణం                 | `npm run test:ecosystem`                                                         |
-| కవర్ గేట్                 | `npm run test:coverage` (75/75/75/70 — స్టేట్మెంట్స్/లైన్స్/ఫంక్షన్స్/బ్రాంచెస్) |
+| కవర్ గేట్                 | `npm run test:coverage` (60/60/60/60 — స్టేట్మెంట్స్/లైన్స్/ఫంక్షన్స్/బ్రాంచెస్) |
 | కవర్ నివేదిక              | `npm run coverage:report`                                                        |
 
 **PR నియమం**: మీరు `src/`, `open-sse/`, `electron/`, లేదా `bin/` లో ఉత్పత్తి కోడ్ మార్చినట్లయితే, మీరు అదే PR లో పరీక్షలను చేర్చాలి లేదా నవీకరించాలి.

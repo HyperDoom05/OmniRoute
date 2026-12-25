@@ -15,7 +15,7 @@ npm run build                  # สร้างโปรดักชัน (Nex
 npm run lint                   # ESLint (คาดหวัง 0 ข้อผิดพลาด; คำเตือนเป็นสิ่งที่มีอยู่แล้ว)
 npm run typecheck:core         # ตรวจสอบ TypeScript (ควรสะอาด)
 npm run typecheck:noimplicit:core  # ตรวจสอบอย่างเข้มงวด (ไม่มี implicit any)
-npm run test:coverage          # หน่วยทดสอบ + เกณฑ์การครอบคลุม (75/75/75/70 — คำสั่ง/บรรทัด/ฟังก์ชัน/สาขา)
+npm run test:coverage          # หน่วยทดสอบ + เกณฑ์การครอบคลุม (60/60/60/60 — คำสั่ง/บรรทัด/ฟังก์ชัน/สาขา)
 npm run check                  # lint + ทดสอบรวมกัน
 npm run check:cycles           # ตรวจจับการพึ่งพาแบบวงกลม
 ```
@@ -326,7 +326,7 @@ baseCooldownMs * 2 ** failureIndex;
 | E2E (Playwright)        | `npm run test:e2e`                                                  |
 | โปรโตคอล E2E (MCP+A2A)  | `npm run test:protocols:e2e`                                        |
 | ระบบนิเวศ               | `npm run test:ecosystem`                                            |
-| เกณฑ์การครอบคลุม        | `npm run test:coverage` (75/75/75/70 — คำสั่ง/บรรทัด/ฟังก์ชัน/สาขา) |
+| เกณฑ์การครอบคลุม        | `npm run test:coverage` (60/60/60/60 — คำสั่ง/บรรทัด/ฟังก์ชัน/สาขา) |
 | รายงานการครอบคลุม       | `npm run coverage:report`                                           |
 
 **กฎ PR**: หากคุณเปลี่ยนแปลงโค้ดการผลิตใน `src/`, `open-sse/`, `electron/`, หรือ `bin/`, คุณต้องรวมหรืออัปเดตการทดสอบใน PR เดียวกัน

@@ -15,7 +15,7 @@ npm run build                  # Ujenzi wa uzalishaji (Next.js 16 standalone)
 npm run lint                   # ESLint (makosa 0 yanatarajiwa; onyo ni ya awali)
 npm run typecheck:core         # Ukaguzi wa TypeScript (inapaswa kuwa safi)
 npm run typecheck:noimplicit:core  # Ukaguzi mkali (hakuna implicit any)
-npm run test:coverage          # Jaribio la kitengo + lango la kufunika (75/75/75/70 — taarifa/mstari/funzioni/matengo)
+npm run test:coverage          # Jaribio la kitengo + lango la kufunika (60/60/60/60 — taarifa/mstari/funzioni/matengo)
 npm run check                  # lint + jaribio pamoja
 npm run check:cycles           # Gundua utegemezi wa mzunguko
 ```
@@ -348,7 +348,7 @@ Kwa mabadiliko yoyote yasiyo ya kawaida, soma uchambuzi unaofanana kwanza:
 | E2E (Playwright)        | `npm run test:e2e`                                                      |
 | Protokali E2E (MCP+A2A) | `npm run test:protocols:e2e`                                            |
 | Mfumo                   | `npm run test:ecosystem`                                                |
-| Lango la kufunika       | `npm run test:coverage` (75/75/75/70 — taarifa/mstari/funzo/mat branch) |
+| Lango la kufunika       | `npm run test:coverage` (60/60/60/60 — taarifa/mstari/funzo/mat branch) |
 | Ripoti ya kufunika      | `npm run coverage:report`                                               |
 
 **Kanuni ya PR**: Ikiwa unabadilisha msimbo wa uzalishaji katika `src/`, `open-sse/`, `electron/`, au `bin/`, lazima uweke au uboreshe vipimo katika PR hiyo hiyo.

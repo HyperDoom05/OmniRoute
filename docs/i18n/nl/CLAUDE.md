@@ -15,7 +15,7 @@ npm run build                  # Productiebouw (Next.js 16 standalone)
 npm run lint                   # ESLint (0 fouten verwacht; waarschuwingen zijn al aanwezig)
 npm run typecheck:core         # TypeScript controle (zou schoon moeten zijn)
 npm run typecheck:noimplicit:core  # Strikte controle (geen impliciete any)
-npm run test:coverage          # Eenheidstests + dekkingseis (75/75/75/70 — statements/lines/functions/branches)
+npm run test:coverage          # Eenheidstests + dekkingseis (60/60/60/60 — statements/lines/functions/branches)
 npm run check                  # lint + test gecombineerd
 npm run check:cycles           # Detecteer circulaire afhankelijkheden
 ```
@@ -352,7 +352,7 @@ Voor elke niet-triviale wijziging, lees eerst de bijbehorende diepgaande analyse
 | E2E (Playwright)        | `npm run test:e2e`                                                          |
 | Protocol E2E (MCP+A2A)  | `npm run test:protocols:e2e`                                                |
 | Ecosysteem              | `npm run test:ecosystem`                                                    |
-| Dekking poort           | `npm run test:coverage` (75/75/75/70 — statements/lines/functions/branches) |
+| Dekking poort           | `npm run test:coverage` (60/60/60/60 — statements/lines/functions/branches) |
 | Dekking rapport         | `npm run coverage:report`                                                   |
 
 **PR-regel**: Als je productiecodes in `src/`, `open-sse/`, `electron/`, of `bin/` wijzigt, moet je tests in dezelfde PR opnemen of bijwerken.

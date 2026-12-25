@@ -15,7 +15,7 @@ npm run build                  # Tuotantorakennus (Next.js 16 standalone)
 npm run lint                   # ESLint (0 virhettä odotettavissa; varoitukset ovat ennestään olemassa)
 npm run typecheck:core         # TypeScript-tarkistus (pitäisi olla puhdas)
 npm run typecheck:noimplicit:core  # Tiukka tarkistus (ei implisiittistä any)
-npm run test:coverage          # Yksikkötestit + kattavuusportti (75/75/75/70 — lauseet/rivit/funktiot/haarat)
+npm run test:coverage          # Yksikkötestit + kattavuusportti (60/60/60/60 — lauseet/rivit/funktiot/haarat)
 npm run check                  # lint + test yhdistettynä
 npm run check:cycles           # Havaitse sykliset riippuvuudet
 ```
@@ -350,7 +350,7 @@ Mikäli teet ei-triviaalia muutosta, lue ensin vastaava syväsukellus:
 | E2E (Playwright)         | `npm run test:e2e`                                                    |
 | Protokolla E2E (MCP+A2A) | `npm run test:protocols:e2e`                                          |
 | Ekosysteemi              | `npm run test:ecosystem`                                              |
-| Peittoportti             | `npm run test:coverage` (75/75/75/70 — lauseet/rivit/funktiot/haarat) |
+| Peittoportti             | `npm run test:coverage` (60/60/60/60 — lauseet/rivit/funktiot/haarat) |
 | Peittoraportti           | `npm run coverage:report`                                             |
 
 **PR-sääntö**: Jos muutat tuotantokoodia kansioissa `src/`, `open-sse/`, `electron/` tai `bin/`, sinun on sisällytettävä tai päivitettävä testit samaan PR:ään.

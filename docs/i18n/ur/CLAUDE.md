@@ -15,7 +15,7 @@ npm run build                  # پروڈکشن بلڈ (Next.js 16 standalone)
 npm run lint                   # ESLint (0 غلطیاں متوقع ہیں؛ انتباہات پہلے سے موجود ہیں)
 npm run typecheck:core         # TypeScript چیک (صاف ہونا چاہیے)
 npm run typecheck:noimplicit:core  # سخت چیک (کوئی ضمنی کوئی نہیں)
-npm run test:coverage          # یونٹ ٹیسٹ + کوریج گیٹ (75/75/75/70 — بیانات/لائنیں/فنکشنز/برانچز)
+npm run test:coverage          # یونٹ ٹیسٹ + کوریج گیٹ (60/60/60/60 — بیانات/لائنیں/فنکشنز/برانچز)
 npm run check                  # lint + ٹیسٹ ملا کر
 npm run check:cycles           # دائروی انحصارات کا پتہ لگائیں
 ```
@@ -332,7 +332,7 @@ baseCooldownMs * 2 ** failureIndex;
 | ای2ای (پلے رائٹ)         | `npm run test:e2e`                                                   |
 | پروٹوکول ای2ای (MCP+A2A) | `npm run test:protocols:e2e`                                         |
 | ایکو سسٹم                | `npm run test:ecosystem`                                             |
-| کوریج گیٹ                | `npm run test:coverage` (75/75/75/70 — بیانات/لائنیں/فنکشنز/برانچیں) |
+| کوریج گیٹ                | `npm run test:coverage` (60/60/60/60 — بیانات/لائنیں/فنکشنز/برانچیں) |
 | کوریج رپورٹ              | `npm run coverage:report`                                            |
 
 **پی آر قاعدہ**: اگر آپ `src/`، `open-sse/`، `electron/`، یا `bin/` میں پروڈکشن کوڈ تبدیل کرتے ہیں، تو آپ کو اسی پی آر میں ٹیسٹ شامل یا اپ ڈیٹ کرنے ہوں گے۔

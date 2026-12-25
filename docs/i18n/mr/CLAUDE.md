@@ -15,7 +15,7 @@ npm run build                  # उत्पादन बिल्ड (Next.js 
 npm run lint                   # ESLint (0 त्रुटी अपेक्षित; चेतावण्या पूर्वीच आहेत)
 npm run typecheck:core         # TypeScript तपासणी (स्वच्छ असावी)
 npm run typecheck:noimplicit:core  # कठोर तपासणी (कोणतीही अप्रत्यक्ष नाही)
-npm run test:coverage          # युनिट चाचण्या + कव्हरेज गेट (75/75/75/70 — विधान/रेषा/कार्ये/शाखा)
+npm run test:coverage          # युनिट चाचण्या + कव्हरेज गेट (60/60/60/60 — विधान/रेषा/कार्ये/शाखा)
 npm run check                  # lint + चाचणी एकत्रित
 npm run check:cycles           # वर्तुळाकार अवलंबन शोधा
 ```
@@ -327,7 +327,7 @@ baseCooldownMs * 2 ** failureIndex;
 | E2E (Playwright)        | `npm run test:e2e`                                             |
 | प्रोटोकॉल E2E (MCP+A2A) | `npm run test:protocols:e2e`                                   |
 | इकोसिस्टम               | `npm run test:ecosystem`                                       |
-| कव्हरेज गेट             | `npm run test:coverage` (75/75/75/70 — विधान/रेषा/कार्ये/शाखा) |
+| कव्हरेज गेट             | `npm run test:coverage` (60/60/60/60 — विधान/रेषा/कार्ये/शाखा) |
 | कव्हरेज रिपोर्ट         | `npm run coverage:report`                                      |
 
 **PR नियम**: जर तुम्ही `src/`, `open-sse/`, `electron/`, किंवा `bin/` मध्ये उत्पादन कोड बदलला, तर तुम्हाला त्या PR मध्ये चाचण्या समाविष्ट करणे किंवा अद्यतनित करणे आवश्यक आहे.

@@ -15,7 +15,7 @@ npm run build                  # 프로덕션 빌드 (Next.js 16 독립형)
 npm run lint                   # ESLint (0 오류 예상; 경고는 기존)
 npm run typecheck:core         # TypeScript 검사 (깨끗해야 함)
 npm run typecheck:noimplicit:core  # 엄격 검사 (암시적 any 없음)
-npm run test:coverage          # 단위 테스트 + 커버리지 게이트 (75/75/75/70 — 문장/라인/함수/브랜치)
+npm run test:coverage          # 단위 테스트 + 커버리지 게이트 (60/60/60/60 — 문장/라인/함수/브랜치)
 npm run check                  # lint + 테스트 결합
 npm run check:cycles           # 순환 의존성 감지
 ```
@@ -325,7 +325,7 @@ baseCooldownMs * 2 ** failureIndex;
 | E2E (Playwright)        | `npm run test:e2e`                                            |
 | 프로토콜 E2E (MCP+A2A)  | `npm run test:protocols:e2e`                                  |
 | 생태계                  | `npm run test:ecosystem`                                      |
-| 커버리지 게이트         | `npm run test:coverage` (75/75/75/70 — 문장/라인/함수/브랜치) |
+| 커버리지 게이트         | `npm run test:coverage` (60/60/60/60 — 문장/라인/함수/브랜치) |
 | 커버리지 보고서         | `npm run coverage:report`                                     |
 
 **PR 규칙**: `src/`, `open-sse/`, `electron/`, 또는 `bin/`의 프로덕션 코드를 변경하는 경우, 동일한 PR에 테스트를 포함하거나 업데이트해야 합니다.

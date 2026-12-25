@@ -15,7 +15,7 @@ npm run build                  # Termelési build (Next.js 16 önálló)
 npm run lint                   # ESLint (0 hiba várható; figyelmeztetések már meglévők)
 npm run typecheck:core         # TypeScript ellenőrzés (tiszta kell legyen)
 npm run typecheck:noimplicit:core  # Szigorú ellenőrzés (nincs implicit any)
-npm run test:coverage          # Egységtesztek + lefedettségi küszöb (75/75/75/70 — állítások/sorok/funkciók/ágak)
+npm run test:coverage          # Egységtesztek + lefedettségi küszöb (60/60/60/60 — állítások/sorok/funkciók/ágak)
 npm run check                  # lint + teszt kombinálva
 npm run check:cycles           # Körkörös függőségek észlelése
 ```
@@ -346,7 +346,7 @@ Bármilyen nem triviális változtatás előtt olvasd el a megfelelő mélyrehat
 | E2E (Playwright)        | `npm run test:e2e`                                                    |
 | Protokoll E2E (MCP+A2A) | `npm run test:protocols:e2e`                                          |
 | Ökoszisztéma            | `npm run test:ecosystem`                                              |
-| Lefedettségi küszöb     | `npm run test:coverage` (75/75/75/70 — állítások/sorok/funkciók/ágak) |
+| Lefedettségi küszöb     | `npm run test:coverage` (60/60/60/60 — állítások/sorok/funkciók/ágak) |
 | Lefedettségi jelentés   | `npm run coverage:report`                                             |
 
 **PR szabály**: Ha megváltoztatod a termelési kódot a `src/`, `open-sse/`, `electron/` vagy `bin/` mappákban, akkor teszteket kell hozzáadnod vagy frissítened ugyanabban a PR-ben.

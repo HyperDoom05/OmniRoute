@@ -15,7 +15,7 @@ npm run build                  # Продуктова версия (Next.js 16 �
 npm run lint                   # ESLint (очакват се 0 грешки; предупрежденията са предварително съществуващи)
 npm run typecheck:core         # Проверка на TypeScript (трябва да е чиста)
 npm run typecheck:noimplicit:core  # Строга проверка (без неявни any)
-npm run test:coverage          # Юнит тестове + покритие (75/75/75/70 — изрази/редове/функции/клонове)
+npm run test:coverage          # Юнит тестове + покритие (60/60/60/60 — изрази/редове/функции/клонове)
 npm run check                  # lint + тест комбинирани
 npm run check:cycles           # Откриване на циклични зависимости
 ```
@@ -350,7 +350,7 @@ baseCooldownMs * 2 ** failureIndex;
 | E2E (Playwright)        | `npm run test:e2e`                                                    |
 | Протокол E2E (MCP+A2A)  | `npm run test:protocols:e2e`                                          |
 | Екосистема              | `npm run test:ecosystem`                                              |
-| Праг на покритие        | `npm run test:coverage` (75/75/75/70 — изрази/редове/функции/клонове) |
+| Праг на покритие        | `npm run test:coverage` (60/60/60/60 — изрази/редове/функции/клонове) |
 | Доклад за покритие      | `npm run coverage:report`                                             |
 
 **Правило за PR**: Ако променяте производствен код в `src/`, `open-sse/`, `electron/` или `bin/`, трябва да включите или актуализирате тестове в същия PR.

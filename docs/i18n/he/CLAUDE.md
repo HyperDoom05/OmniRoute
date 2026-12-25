@@ -15,7 +15,7 @@ npm run build                  # בניית הפקה (Next.js 16 עצמאי)
 npm run lint                   # ESLint (0 שגיאות צפויות; אזהרות קיימות מראש)
 npm run typecheck:core         # בדיקת TypeScript (אמור להיות נקי)
 npm run typecheck:noimplicit:core  # בדיקה מחמירה (בלי implicit any)
-npm run test:coverage          # בדיקות יחידה + שער כיסוי (75/75/75/70 — משפטים/שורות/פונקציות/סניפים)
+npm run test:coverage          # בדיקות יחידה + שער כיסוי (60/60/60/60 — משפטים/שורות/פונקציות/סניפים)
 npm run check                  # lint + בדיקות משולבות
 npm run check:cycles           # זיהוי תלותיות מעגליות
 ```
@@ -345,7 +345,7 @@ baseCooldownMs * 2 ** failureIndex;
 | E2E (Playwright)        | `npm run test:e2e`                                                   |
 | פרוטוקול E2E (MCP+A2A)  | `npm run test:protocols:e2e`                                         |
 | אקוסיסטם                | `npm run test:ecosystem`                                             |
-| שער כיסוי               | `npm run test:coverage` (75/75/75/70 — הצהרות/שורות/פונקציות/סניפים) |
+| שער כיסוי               | `npm run test:coverage` (60/60/60/60 — הצהרות/שורות/פונקציות/סניפים) |
 | דוח כיסוי               | `npm run coverage:report`                                            |
 
 **כלל PR**: אם אתה משנה קוד ייצור ב-`src/`, `open-sse/`, `electron/`, או `bin/`, עליך לכלול או לעדכן בדיקות באותו PR.

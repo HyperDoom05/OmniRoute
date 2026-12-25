@@ -1,15 +1,15 @@
 # open-sse/services/ — Routing Engine & Cross-Cutting Services
 
-**Purpose**: 134 service modules (top-level) powering request routing, rate limiting, quota management, token refresh, fallback strategies, and runtime state. The combo routing engine (`combo.ts`) is the core; supporting services handle resilience, accounting, and decision-making.
+**Purpose**: Service modules powering request routing, rate limiting, quota management, token refresh, fallback strategies, and runtime state. The combo routing engine (`combo.ts`) is the core; supporting services handle resilience, accounting, and decision-making.
 
-Live count: `ls open-sse/services/*.ts | wc -l` (currently 134). More including sub-dirs like `autoCombo/` and `compression/`.
+Count the top-level modules with `ls open-sse/services/*.ts | wc -l`. More live in sub-dirs like `autoCombo/` and `compression/`.
 
 ---
 
 ## Combo Routing Engine
 
 - **`combo.ts`** — Entry point for multi-model routing. **`handleComboChat()`** iterates through targets in order until success or all fail. **`resolveComboTargets()`** expands combo config into ordered `ResolvedComboTarget[]` (provider + model + account + credentials).
-- **Strategies** (17): `priority`, `weighted`, `fill-first`, `round-robin`, `P2C`, `random`, `least-used`, `reset-aware`, `reset-window`, `cost-optimized`, `strict-random`, `auto`, `lkgp`, `context-optimized`, `context-relay`, `headroom`, `fusion`. Source: `ROUTING_STRATEGY_VALUES` in `src/shared/constants/routingStrategies.ts`.
+- **Strategies**: listed in `ROUTING_STRATEGY_VALUES` in `src/shared/constants/routingStrategies.ts`; read them there rather than from a copy.
 - Each target calls **`handleSingleModel()`** which wraps `handleChatCore()` with per-target error handling and circuit breaker checks.
 
 ## Key Services
@@ -18,7 +18,7 @@ Live count: `ls open-sse/services/*.ts | wc -l` (currently 134). More including 
 
 - **`rateLimitManager.ts`** — Token bucket per API key + provider combo. Rejects before dispatch.
 - **`usage.ts`** — Per-request token/cost consumption tracking.
-- **`quotaCache.ts`** — In-memory quota snapshots, pre-loaded at startup.
+- **`src/domain/quotaCache.ts`** (outside this directory) — In-memory quota snapshots, pre-loaded at startup.
 
 ### Account & Token Management
 
@@ -73,7 +73,7 @@ Live count: `ls open-sse/services/*.ts | wc -l` (currently 134). More including 
 ## Anti-Patterns
 
 - Synchronous DB calls in `combo.ts` hot path — pre-compute and cache
-- Retry logic in handlers — use `retry()` from resilience service
+- Retry logic in handlers — account and model fallback belong in `accountFallback.ts`
 - Direct provider config access — use `providerRegistry` getter functions
 - Hardcoded fallback chains — define in `modelFamilyFallback.ts`
 - State mutations across concurrent requests — use request-scoped context only

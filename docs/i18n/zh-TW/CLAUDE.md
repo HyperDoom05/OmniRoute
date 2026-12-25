@@ -15,7 +15,7 @@ npm run build                  # 生產構建（Next.js 16 獨立版）
 npm run lint                   # ESLint（預期 0 個錯誤；警告為先前存在）
 npm run typecheck:core         # TypeScript 檢查（應為乾淨）
 npm run typecheck:noimplicit:core  # 嚴格檢查（無隱式 any）
-npm run test:coverage          # 單元測試 + 覆蓋門檻（75/75/75/70 — 語句/行/函數/分支）
+npm run test:coverage          # 單元測試 + 覆蓋門檻（60/60/60/60 — 語句/行/函數/分支）
 npm run check                  # lint + 測試組合
 npm run check:cycles           # 檢測循環依賴
 ```
@@ -330,7 +330,7 @@ baseCooldownMs * 2 ** failureIndex;
 | E2E (Playwright)        | `npm run test:e2e`                                        |
 | 協議 E2E (MCP+A2A)      | `npm run test:protocols:e2e`                              |
 | 生態系統                | `npm run test:ecosystem`                                  |
-| 覆蓋門限                | `npm run test:coverage` (75/75/75/70 — 語句/行/函數/分支) |
+| 覆蓋門限                | `npm run test:coverage` (60/60/60/60 — 語句/行/函數/分支) |
 | 覆蓋報告                | `npm run coverage:report`                                 |
 
 **PR 規則**：如果您更改了 `src/`、`open-sse/`、`electron/` 或 `bin/` 中的正式程式碼，您必須在同一 PR 中包含或更新測試。

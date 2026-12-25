@@ -15,7 +15,7 @@ npm run build                  # Construcción de producción (Next.js 16 indepe
 npm run lint                   # ESLint (se esperan 0 errores; las advertencias son preexistentes)
 npm run typecheck:core         # Verificación de TypeScript (debería estar limpio)
 npm run typecheck:noimplicit:core  # Verificación estricta (sin any implícito)
-npm run test:coverage          # Pruebas unitarias + puerta de cobertura (75/75/75/70 — declaraciones/líneas/funciones/ramas)
+npm run test:coverage          # Pruebas unitarias + puerta de cobertura (60/60/60/60 — declaraciones/líneas/funciones/ramas)
 npm run check                  # lint + test combinados
 npm run check:cycles           # Detectar dependencias circulares
 ```
@@ -353,7 +353,7 @@ Para cualquier cambio no trivial, lee primero el análisis correspondiente:
 | E2E (Playwright)        | `npm run test:e2e`                                                           |
 | Protocolo E2E (MCP+A2A) | `npm run test:protocols:e2e`                                                 |
 | Ecosistema              | `npm run test:ecosystem`                                                     |
-| Puerta de cobertura     | `npm run test:coverage` (75/75/75/70 — declaraciones/líneas/funciones/ramas) |
+| Puerta de cobertura     | `npm run test:coverage` (60/60/60/60 — declaraciones/líneas/funciones/ramas) |
 | Informe de cobertura    | `npm run coverage:report`                                                    |
 
 **Regla de PR**: Si cambias el código de producción en `src/`, `open-sse/`, `electron/`, o `bin/`, debes incluir o actualizar pruebas en el mismo PR.

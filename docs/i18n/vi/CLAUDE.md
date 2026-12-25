@@ -15,7 +15,7 @@ npm run build                  # Xây dựng sản phẩm (Next.js 16 độc l�
 npm run lint                   # ESLint (0 lỗi mong đợi; cảnh báo là có sẵn trước)
 npm run typecheck:core         # Kiểm tra TypeScript (nên sạch)
 npm run typecheck:noimplicit:core  # Kiểm tra nghiêm ngặt (không có implicit any)
-npm run test:coverage          # Kiểm tra đơn vị + cổng độ phủ (75/75/75/70 — câu lệnh/dòng/chức năng/nhánh)
+npm run test:coverage          # Kiểm tra đơn vị + cổng độ phủ (60/60/60/60 — câu lệnh/dòng/chức năng/nhánh)
 npm run check                  # lint + kiểm tra kết hợp
 npm run check:cycles           # Phát hiện phụ thuộc vòng
 ```
@@ -352,7 +352,7 @@ kết nối tiếp tục phục vụ các model khác.
 | E2E (Playwright)        | `npm run test:e2e`                                                          |
 | Giao thức E2E (MCP+A2A) | `npm run test:protocols:e2e`                                                |
 | Hệ sinh thái            | `npm run test:ecosystem`                                                    |
-| Cổng bao phủ            | `npm run test:coverage` (75/75/75/70 — statements/lines/functions/branches) |
+| Cổng bao phủ            | `npm run test:coverage` (60/60/60/60 — statements/lines/functions/branches) |
 | Báo cáo bao phủ         | `npm run coverage:report`                                                   |
 
 **Quy tắc PR**: Nếu bạn thay đổi mã sản xuất trong `src/`, `open-sse/`, `electron/`, hoặc `bin/`, bạn phải bao gồm hoặc cập nhật các bài kiểm tra trong cùng một PR.

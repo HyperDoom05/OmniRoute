@@ -15,7 +15,7 @@ npm run build                  # ساخت تولید (نسخه مستقل Next.j
 npm run lint                   # ESLint (انتظار می‌رود 0 خطا؛ هشدارها از قبل وجود دارند)
 npm run typecheck:core         # بررسی TypeScript (باید تمیز باشد)
 npm run typecheck:noimplicit:core  # بررسی سخت‌گیرانه (بدون any ضمنی)
-npm run test:coverage          # تست‌های واحد + دروازه پوشش (75/75/75/70 — بیانیه‌ها/خطوط/توابع/شاخه‌ها)
+npm run test:coverage          # تست‌های واحد + دروازه پوشش (60/60/60/60 — بیانیه‌ها/خطوط/توابع/شاخه‌ها)
 npm run check                  # lint + تست ترکیب شده
 npm run check:cycles           # شناسایی وابستگی‌های دایره‌ای
 ```
@@ -330,7 +330,7 @@ baseCooldownMs * 2 ** failureIndex;
 | E2E (Playwright)        | `npm run test:e2e`                                                   |
 | پروتکل E2E (MCP+A2A)    | `npm run test:protocols:e2e`                                         |
 | اکوسیستم                | `npm run test:ecosystem`                                             |
-| دروازه پوشش             | `npm run test:coverage` (75/75/75/70 — بیانیه‌ها/خطوط/توابع/شاخه‌ها) |
+| دروازه پوشش             | `npm run test:coverage` (60/60/60/60 — بیانیه‌ها/خطوط/توابع/شاخه‌ها) |
 | گزارش پوشش              | `npm run coverage:report`                                            |
 
 **قانون PR**: اگر کد تولید را در `src/`، `open-sse/`، `electron/` یا `bin/` تغییر دهید، باید تست‌ها را در همان PR شامل یا به‌روزرسانی کنید.

@@ -15,7 +15,7 @@ npm run build                  # Pembinaan pengeluaran (Next.js 16 standalone)
 npm run lint                   # ESLint (0 ralat dijangka; amaran adalah sedia ada)
 npm run typecheck:core         # Semakan TypeScript (seharusnya bersih)
 npm run typecheck:noimplicit:core  # Semakan ketat (tiada implicit any)
-npm run test:coverage          # Ujian unit + pintu liputan (75/75/75/70 — kenyataan/garis/fungsi/cabang)
+npm run test:coverage          # Ujian unit + pintu liputan (60/60/60/60 — kenyataan/garis/fungsi/cabang)
 npm run check                  # lint + ujian digabungkan
 npm run check:cycles           # Mengesan kebergantungan bulat
 ```
@@ -347,7 +347,7 @@ Untuk sebarang perubahan yang tidak remeh, baca analisis mendalam yang sepadan t
 | E2E (Playwright)        | `npm run test:e2e`                                                     |
 | Protokol E2E (MCP+A2A)  | `npm run test:protocols:e2e`                                           |
 | Ekosistem               | `npm run test:ecosystem`                                               |
-| Pintu liputan           | `npm run test:coverage` (75/75/75/70 — pernyataan/garis/fungsi/cabang) |
+| Pintu liputan           | `npm run test:coverage` (60/60/60/60 — pernyataan/garis/fungsi/cabang) |
 | Laporan liputan         | `npm run coverage:report`                                              |
 
 **Peraturan PR**: Jika anda mengubah kod pengeluaran dalam `src/`, `open-sse/`, `electron/`, atau `bin/`, anda mesti menyertakan atau mengemas kini ujian dalam PR yang sama.
