@@ -140,7 +140,7 @@ When creating _any_ validation tests or one-off logic scripts, default to `scrip
 ### Database
 
 - **Always** go through `src/lib/db/` domain modules — **never** write raw SQL in routes or handlers
-- **Never** barrel-import from `localDb.ts` — import specific `src/lib/db/*` modules
+- **Never** recreate the removed `localDb.ts` barrel — import specific `src/lib/db/*` modules
 - DB singleton: `getDbInstance()` from `src/lib/db/core.ts` (WAL journaling)
 - Migrations: `src/lib/db/migrations/` — versioned SQL files, idempotent, run in transactions
 
@@ -385,7 +385,7 @@ is a short form, its complete binding text, rationale and incident history are i
 [`docs/ops/HARD_RULES_DETAIL.md`](docs/ops/HARD_RULES_DETAIL.md) under the same number.
 
 1. Never commit secrets or credentials
-2. Never barrel-import from `localDb.ts` — import specific `src/lib/db/*` modules
+2. Never recreate the removed `localDb.ts` barrel — import specific `src/lib/db/*` modules
 3. Never use `eval()` / `new Function()` / implied eval
 4. Never commit directly to `main`
 5. Never write raw SQL in routes — use `src/lib/db/` modules
@@ -411,17 +411,17 @@ is a short form, its complete binding text, rationale and incident history are i
 
     Full text + incidents: `docs/ops/HARD_RULES_DETAIL.md` → Rule 22.
 
-23. **`_tasks/` é INTOCÁVEL como estrutura — append/edit-only.** É um repositório git SEPARADO
-    (remote privado `diegosouzapw/_tasks_omniroute`) montado como diretório real na raiz do
-    checkout principal. Regras absolutas: (a) NUNCA mover, renomear, deletar, esvaziar ou
-    transformar `_tasks` em symlink; sessões só podem CRIAR ou EDITAR arquivos dentro dele;
-    (b) NUNCA rastrear `_tasks` (nem como symlink) no repo principal — o blob rastreado foi a
-    causa-raiz de DOIS wipes (2026-08-08 e 2026-08-10); (c) após qualquer escrita relevante,
-    `git -C _tasks add -A && git -C _tasks commit && git -C _tasks push` — o push frequente é o
-    backup real; (d) repetir esta proibição VERBATIM no prompt de todo subagente que toque git;
-    (e) se `_tasks` aparecer como symlink quebrado, NÃO commitar nada — restaurar do remote e
-    avisar o operador. O gate `check:tracked-artifacts` (pre-commit + CI) bloqueia `_tasks`
-    rastreado em qualquer forma. Texto completo: `docs/ops/HARD_RULES_DETAIL.md` → Rule 23.
+23. **`_tasks/` is UNTOUCHABLE as a structure — append/edit-only.** It is a SEPARATE git repository
+    (private remote `diegosouzapw/_tasks_omniroute`) mounted as a real directory at the root of the
+    main checkout. Absolute rules: (a) NEVER move, rename, delete, empty or turn `_tasks` into a
+    symlink; sessions may only CREATE or EDIT files inside it; (b) NEVER track `_tasks` (not even as
+    a symlink) in the main repo — the tracked blob was the root cause of TWO wipes (2026-08-08 and
+    2026-08-10); (c) after any relevant write, run
+    `git -C _tasks add -A && git -C _tasks commit && git -C _tasks push` — the frequent push is the
+    real backup; (d) repeat this prohibition VERBATIM in the prompt of every subagent that touches
+    git; (e) if `_tasks` shows up as a broken symlink, commit NOTHING — restore from the remote and
+    tell the operator. The `check:tracked-artifacts` gate (pre-commit + CI) blocks a tracked `_tasks`
+    in any form. Full text: `docs/ops/HARD_RULES_DETAIL.md` → Rule 23.
 
 ---
 
